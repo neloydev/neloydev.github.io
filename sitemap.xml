@@ -3,11 +3,23 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://neloydev.github.io/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://neloydev.github.io/neloy-chandra-deb.jpg</image:loc>
       <image:title>Neloy Chandra Deb</image:title>
       <image:caption>Neloy Chandra Deb — Software Developer &amp; Creator</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://neloydev.github.io/neloy-chandra-deb-square.jpg</image:loc>
+      <image:title>Neloy Chandra Deb</image:title>
+      <image:caption>Neloy Chandra Deb (neloydev) — portrait</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://neloydev.github.io/neloy-chandra-deb-4x3.jpg</image:loc>
+      <image:title>Neloy Chandra Deb</image:title>
+      <image:caption>Neloy Chandra Deb (neloydev) — Aura Vibes founder and developer</image:caption>
     </image:image>
   </url>
 </urlset>
